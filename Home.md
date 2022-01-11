@@ -6,5 +6,5 @@ Bioinformatics Specialist, CS Major<br>
 Email: kevo.zhu@mail.utoronto.ca
 
 # Course Journal
-1. Account Setup
+1. [Account Setup](https://github.com/bcb420-2022/Kevin_Zhu/wiki/Account-Setup)
 
