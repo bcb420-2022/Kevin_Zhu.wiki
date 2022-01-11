@@ -20,6 +20,8 @@ Date started: 2022-01-11; completed: 2022-01-
 * I will need to set up [Docker](https://www.docker.com/products/docker-desktop) in next step. 
 
 # References
-Steipe, B., & Isserlin, R. (2022). Chapter 2 Your Course Journal. https://bcb420-2021.github.io/General_course_prep/wiki.html. <br>
-Quercus (2022). Account Setup. https://q.utoronto.ca/courses/248455/assignments/758012. <br>
-Steipe, B., & Isserlin, R. (2022). Chapter 3 Your Course Journal. https://bcb420-2022.github.io/General_course_prep/journal.html. <br>
+Steipe, B., & Isserlin, R. (2022). Chapter 2 Your Course Journal. https://bcb420-2021.github.io/General_course_prep/wiki.html. 
+
+Quercus (2022). Account Setup. https://q.utoronto.ca/courses/248455/assignments/758012. 
+
+Steipe, B., & Isserlin, R. (2022). Chapter 3 Your Course Journal. https://bcb420-2022.github.io/General_course_prep/journal.html.
