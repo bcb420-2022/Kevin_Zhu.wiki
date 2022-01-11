@@ -2,7 +2,7 @@
 Set up the user Github Page in this course's [organization quiz](https://github.com/bcb420-2022). Start the course wiki and write in this journal detailing the aforementioned steps.
 
 Time estimated: 1 h; taken 1.5 h;
-Date started: 2022-01-11; completed: 2022-01-
+Date started: 2022-01-11; completed: 2022-01-11
 
 # Progress
 * Created an [issue](https://github.com/bcb420-2022/Student_Wiki/issues/30) in the student wiki repo.
