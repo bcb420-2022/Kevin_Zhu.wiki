@@ -1,1 +1,4 @@
-Welcome to the Kevin_Zhu wiki!
+Welcome to the my wiki!
+
+### Course Journal
+
