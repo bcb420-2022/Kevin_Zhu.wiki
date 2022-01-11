@@ -1,4 +1,10 @@
-Welcome to the my wiki!
+# Information about Me!
+Kevin Zhu<br>
+Bioinformatics Specialist, CS Major<br>
+[The Matter Lab](https://www.matter.toronto.edu/)
 
-### Course Journal
+Email: kevo.zhu@mail.utoronto.ca
+
+# Course Journal
+1. Account Setup
 
